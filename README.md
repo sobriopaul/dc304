@@ -20,6 +20,12 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Lab 1: Dynamic Projects
+
+1. **Why do we `await params` in Next.js 16?** `params` is a promise in Next.js 16, so we await it before reading route values such as the project slug.
+2. **When do the loading and error screens show?** `loading.tsx` appears while a route segment is waiting for its page to finish. `error.tsx` appears when rendering in that segment throws an error.
+3. **Why must `error.tsx` start with `"use client"`?** It is an interactive error boundary with a button and recovery callback, which must run in a Client Component.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
